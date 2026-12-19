@@ -1,0 +1,6 @@
+vp-pics.webp: pictures from Noto Emoji, Copyright Google LLC, Apache License 2.0
+https://github.com/googlefonts/noto-emoji  http://www.apache.org/licenses/LICENSE-2.0
+The fence, egret, arrows, net, grass and yali are Prakamyam's own drawings.
+
+vp-dice.mp3: made from "Casino Audio" by Kenney (www.kenney.nl), Creative Commons CC0 1.0
+https://kenney.nl/assets/casino-audio
