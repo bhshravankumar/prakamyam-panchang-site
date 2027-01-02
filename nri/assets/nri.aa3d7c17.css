@@ -1,0 +1,70 @@
+@font-face{font-family:Ramabhadra;src:url(/assets/fonts/ramabhadra-te.woff2) format('woff2');font-display:swap;unicode-range:U+0C00-0C7F,U+200C-200D,U+25CC}@font-face{font-family:Ramabhadra;src:url(/assets/fonts/ramabhadra-la.woff2) format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Mandali;src:url(/assets/fonts/mandali-te.woff2) format('woff2');font-display:swap;unicode-range:U+0C00-0C7F,U+200C-200D,U+25CC}@font-face{font-family:Mandali;src:url(/assets/fonts/mandali-la.woff2) format('woff2');font-display:swap;unicode-range:U+0000-00FF,U+2000-206F}
+:root{--bg:#F4E6C4;--paper:#FCF5E3;--rule:#E8D6AE;--ink:#2E1C0E;--soft:#6E4F2E;--red:#A3271B;--green:#2C6E49;--brand:#7A2E1A}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;color:var(--ink);background:var(--bg);font:17px/1.55 Mandali,'Noto Sans Telugu',system-ui,sans-serif}a{color:var(--brand)}
+.in{max-width:760px;margin:0 auto;padding:0 14px}header{background:var(--brand)}.bar{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:56px}.br{display:flex;align-items:center;gap:8px;color:#fff;text-decoration:none}.br img{border-radius:50%}.br b{font-size:19px}.br small{color:#F3E4C0}
+.bc{font-size:14px;color:var(--soft);margin:12px 0 0}.bc i{font-style:normal}h1{font-size:27px;line-height:1.25;margin:12px 0 2px;color:var(--brand)}h2{font-size:20px;margin:22px 0 8px;color:var(--brand)}.pl{margin:0 0 10px;color:var(--soft)}
+.tabs{display:flex;gap:6px;overflow-x:auto;margin:10px 0}.tabs button{flex:1 0 auto;min-height:44px;padding:6px 12px;border:1px solid #C9A46A;border-radius:10px;background:var(--paper);color:var(--ink);font:inherit;font-size:15px;cursor:pointer}.tabs button[aria-pressed=true]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.dl{font-size:19px;font-weight:700;margin:12px 0 0}.yl{margin:2px 0 10px;color:var(--soft)}.big{background:#fff6e6;border:1px solid var(--red);border-radius:12px;padding:12px 14px;text-align:center;margin:10px 0}.big small{display:block;color:var(--red)}.big b{font-size:25px;line-height:1.3;color:var(--red)}
+.now{padding:9px 12px;border-radius:10px;background:#E4EFDF;color:#1d5236;margin:10px 0}.now.bad{background:#F8DDD6;color:#8d1d12}
+.sm{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin:10px 0}.sm div{background:var(--paper);border:1px solid var(--rule);border-radius:10px;padding:8px;text-align:center}.sm small{display:block;color:var(--soft);font-size:14px}.sm b{font-size:16px;line-height:1.3;display:block}
+table{width:100%;border-collapse:collapse;background:var(--paper);border:1px solid var(--rule);border-radius:10px}th,td{text-align:left;vertical-align:top;padding:9px 11px;border-top:1px solid var(--rule)}tr:first-child>*{border-top:0}th{font-weight:400;color:var(--soft);width:36%}.bad td{color:var(--red)}.good td{color:var(--green)}.sc{overflow-x:auto}.wk{font-size:15.5px}.wk th{width:auto;white-space:nowrap}.wk .on{background:#F6DFA6}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0}.chips a{background:var(--paper);border:1px solid var(--rule);border-radius:9px;padding:7px 11px;text-decoration:none}.go{display:inline-block;background:var(--brand);color:#fff;text-decoration:none;padding:11px 16px;border-radius:10px;margin:14px 0 0}
+.find input{width:100%;padding:13px 14px;border:2px solid var(--brand);border-radius:12px;font:inherit;background:#fff}.find button{font:inherit;margin:9px 0 0;padding:9px 14px;min-height:44px;border:1px solid #C9A46A;border-radius:10px;background:var(--paper);color:var(--brand);cursor:pointer}.find ul{list-style:none;margin:6px 0 0;padding:0}.find li a{display:block;padding:10px 12px;background:var(--paper);border:1px solid var(--rule);border-radius:9px;margin:4px 0;text-decoration:none}.find li small{color:var(--soft)}
+footer{margin:30px auto 0;padding:14px;border-top:1px solid #C9A46A;color:var(--soft);font-size:15px}footer .cr{font-size:13.5px}
+@media(max-width:520px){.wk{font-size:14px}.wk th,.wk td{padding:8px 5px}.wk tr>th:first-child{white-space:normal;width:58px}.sm{grid-template-columns:1fr 1fr}.br small{display:none}h1{font-size:24px}}
+.fs th{width:42%}
+.stp img{display:block;width:100%;max-width:360px;height:auto;margin:12px 0;border-radius:12px;border:1px solid #C9A46A}.stp .go{border:0;font:inherit;cursor:pointer;margin-right:8px}.stp button[disabled]{opacity:.6}
+.ek th,.ek td{width:auto;padding:9px 8px}.ek th{width:28%;color:var(--ink)}.ek td{width:36%}.ek small{display:block;color:var(--soft);font-size:14px;line-height:1.4;font-weight:400}.ek tr:first-child th{color:var(--soft);font-size:14.5px}.ek .past{opacity:.5}.ek .nx{background:#F6DFA6}.sm1{color:var(--soft)}
+.eka p{margin:4px 0 0}.eb{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 4px}.eb .go{border:0;font:inherit;font-weight:700;cursor:pointer;margin:0;flex:1 1 240px;text-align:center}.eb .alt{background:var(--green)}.nt{font-size:15px;color:var(--soft);margin:6px 0 12px}h3{font-size:17px;margin:12px 0 4px;color:var(--brand)}
+@media(max-width:520px){.ek th,.ek td{padding:8px 5px;font-size:15px}.ek small{font-size:13px}}
+.hb.hme{width:42px;flex:none;margin-left:auto}.br{min-width:0}.br small{white-space:nowrap}@media(max-width:480px){.br small{display:none}}@media(max-width:350px){.br b{font-size:16px}.br img{width:30px;height:30px}.br{gap:6px}}
+
+/* letter size (A+) and the language box – the same for the main site and the NRI pages (30 Dec 2026).
+   --z: how much bigger than the drawn sizes; size.js changes it when the visitor chooses. Header and games keep their own size. */
+:root{--z:1.12}
+main,footer,dialog.menu>*,#cities>*{zoom:var(--z)}
+main:has(#vp){zoom:1}main:has(#vp)>.sec,main:has(#vp)>.top,main:has(#vp)>.links{zoom:var(--z)}
+@media (max-width:330px){main,footer{zoom:min(var(--z),1.2)}}
+@media (min-width:600px){header .in,.nav .in{max-width:calc(760px*var(--z));padding:0 calc(14px*var(--z))}}
+@media print{:root{--z:1!important}}
+header{position:relative;z-index:30}header .bar{position:relative}
+.lsw{border:0;border-radius:0;overflow:visible;display:flex;flex:none;margin-right:50px}
+.lsw a:not([aria-current]){display:none}
+.lsw a[aria-current],.hb{box-sizing:border-box;font:700 15px/1 system-ui,'Noto Sans Telugu','Noto Sans Devanagari',sans-serif;letter-spacing:0;color:#FCEFD2;background:none;border:1px solid rgba(252,239,210,.6);border-radius:8px;height:36px;width:52px;min-width:0;padding:0;margin:0;display:flex;align-items:center;justify-content:center;text-decoration:none;cursor:pointer}
+.lsw a[aria-current]{font-size:0}.lsw a:after,.hb.l:after{font-size:15px;content:"En"}
+.lsw [hreflang=te]:after,.hb.l.te:after{content:"తె"}.lsw [hreflang=hi]:after,.hb.l.hi:after{content:"हि"}
+.lsw a:before,.hb.l:before{content:"";order:2;border:4px solid transparent;border-top-color:currentColor;border-bottom:0;margin-left:5px}
+.hb.z{width:42px;position:absolute;right:14px;top:50%;transform:translateY(-50%)}
+.hb[aria-expanded=true]{background:#FCEFD2;color:#7A2E1A}.hb:focus-visible,.hpop button:focus-visible,.hpop a:focus-visible{outline:3px solid #F0B24A;outline-offset:1px}
+.hpop{position:absolute;right:14px;top:calc(100% - 2px);background:#FCF5E3;color:#2E1C0E;border:1px solid #C9A46A;border-radius:12px;box-shadow:0 10px 28px rgba(60,30,10,.35);padding:8px;font-size:18px;line-height:1.4}
+.hpop a{display:flex;justify-content:space-between;gap:20px;min-width:180px;padding:11px 14px;border-radius:8px;text-decoration:none;color:#2E1C0E;font-size:19px}
+.hpop a:hover{background:#F3E4C0}.hpop a[aria-current]{background:#F3E4C0;color:#7A2E1A;font-weight:700}.hpop a[aria-current]:after{content:"✓"}
+.hpop p{margin:2px 6px 8px;color:#6E4F2E}.hpop .hz{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;width:min(320px,calc(100vw - 46px))}
+.hpop button{font:inherit;min-width:0;height:74px;padding:0 2px;border:1px solid #C9A46A;border-radius:10px;background:#fff;color:#7A2E1A;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
+.hpop button b{line-height:1.2}.hpop button small{font-size:13px;line-height:1.15;color:#6E4F2E}.hpop button[aria-pressed=true]{background:#7A2E1A;color:#FCEFD2;border-color:#7A2E1A}.hpop button[aria-pressed=true] small{color:#FCEFD2}
+@media (min-width:600px){.hb.z,.hpop{right:calc(14px*var(--z))}}
+@media (max-width:300px){.hb.l,.lsw a[aria-current]{width:44px}.hb.z{width:38px}.lsw{margin-right:44px}}
+@media (scripting:none){.lsw{margin-right:0;gap:6px}.lsw a,.lsw a:not([aria-current]){display:flex;align-items:center}}
+/* big letters on a small phone (size.js: .nw) */
+.tg{grid-template-columns:repeat(auto-fit,minmax(128px,1fr))}.tg>*,.tg input{min-width:0}.tg input[type=date],.tg input[type=time]{padding-left:6px;padding-right:6px}
+.jaya{white-space:normal!important}
+.nw #sank .sgrid,.nw .tg{grid-template-columns:minmax(0,1fr)}.nw #sank .sgrid>*,.nw #sank input,.nw #sank select{min-width:0;max-width:100%}.nw .gyo{columns:1}.nw .towns th,.nw .towns td{display:block;width:auto}.nw .towns th{border-bottom:0;padding-bottom:0}.nw main a{white-space:normal!important}.nw .rashis{grid-template-columns:repeat(2,minmax(0,1fr))}.nw main td,.nw main th{white-space:normal;padding-left:5px;padding-right:5px}.nw main .paper,.nw main .sec{padding-left:10px;padding-right:10px}.nw .in{padding-left:10px;padding-right:10px}
+/* the clock line and the month table: on a phone they keep their size, so that no time and no weekday is cut (the lists around them grow) */
+@media (max-width:600px){.tline,.cal{zoom:calc(1/var(--z))}}
+/* as many boxes in a row as before, only on a narrow phone with big letters fewer */
+@media (max-width:600px){.tline{margin-left:calc(32px*(1 - var(--z)));margin-right:calc(32px*(1 - var(--z)))}.nw .tline{margin-left:-14px;margin-right:-8px}
+.tiles{grid-template-columns:repeat(auto-fill,minmax(calc(150px/var(--z)),1fr))}.rkg{grid-template-columns:repeat(auto-fit,minmax(calc(140px/var(--z)),1fr))}.rcs{grid-template-columns:repeat(auto-fill,minmax(calc(220px/var(--z)),1fr))}.list div{grid-template-columns:repeat(auto-fill,minmax(calc(130px/var(--z)),1fr))}}
+.nw .tiles{grid-template-columns:1fr}
+.nw .yrs{flex-wrap:wrap}.nw .yrs .b{font-size:14px;height:auto;min-height:34px;max-width:100%;white-space:normal}
+.nw main .t td,.nw main .t th{overflow-wrap:anywhere}
+.nw .tl.order li div{grid-template-columns:minmax(0,1fr)}
+
+/* the HERO Palaka card at the foot of every page, and the room for Google's ad bar (foot.js) */
+.hpc{display:grid;grid-template-columns:104px 1fr;gap:10px 13px;align-items:center;background:#FFFBF0;border:2px solid #F2C14E;border-radius:16px;padding:12px 13px;margin:14px 0;text-decoration:none;color:#2E1C0E}.hpc img{display:block;width:104px;height:104px}.hpc small,.hpc em{display:block;font-style:normal;line-height:1.4}.hpc small{color:#6E4F2E;font-size:14px}.hpc b{display:block;font-size:19px;line-height:1.3;color:#7A2E1A;margin:1px 0 3px}.hpc em{font-size:15.5px}.hpc i{grid-column:1/3;font-style:normal;text-align:center;background:#2C6E49;color:#fff;border-radius:10px;padding:10px}
+.totop{bottom:calc(18px + var(--ab,0px))!important}
+@media print{.hpc{display:none}}
+.mini{padding:12px 16px 14px}.mini .mh{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px}.mini h2{font:20px/1.4 Ramabhadra,serif;color:#7A2E1A;margin:0}
+.mini select{font:inherit;font-size:16px;color:#7A2E1A;background:#fff;border:1px solid #C9A46A;border-radius:8px;min-height:40px;padding:4px 8px;max-width:100%}.mini .yl{text-align:left;margin:2px 0 8px}.mini .go{margin-top:12px}
+html[lang=hi] .mini h2{font-weight:700}.rashis.towns{grid-template-columns:repeat(4,minmax(0,1fr))}.rashis.towns .me{border-color:#7A2E1A;font-weight:700}
+@media (max-width:600px){.rashis.towns{grid-template-columns:repeat(3,minmax(0,1fr))}}@media (max-width:340px){.rashis.towns{grid-template-columns:repeat(2,minmax(0,1fr))}}
